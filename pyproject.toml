@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oblast"
+version = "2.1.0"
+description = "OS command injection scanner (GET/POST/Header) for authorised testing"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+dependencies = ["requests"]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OBlast = "oblast.cli:main"
+
+[tool.setuptools]
+packages = ["oblast"]
